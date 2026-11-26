@@ -1,0 +1,16 @@
+[nemesis]
+version=1.1
+id=amdhome.advanced-volume-control
+name=Advanced Volume Control
+type=application
+package-version=@VERSION@
+short-desc="Set the volume of any audio stream without switching to it."
+detailed-desc=Shows a volume control for every audio stream your car has (Radio, Bluetooth, Android Auto, CarPlay, Nav, Phone and Beeps). Set any of them without switching sources. Streams are detected automatically, and you can choose which ones to show.
+os="any"
+models="any"
+
+[app.0]
+kind=apk
+path=app/AdvVolumeControl.apk
+package=org.amdhome.advancedvolumecontrol
+component=org.amdhome.advancedvolumecontrol/.MainActivity

@@ -1,0 +1,5 @@
+dist/
+*.jks
+*.p12
+*.key
+pass.txt

@@ -1,0 +1,74 @@
+{
+  "_comment": [
+    "Stream rules for Advanced Volume Control. Names are Kia's MicomAudioManagerConstant.StreamType constants.",
+    "Patterns: an exact name, or * as a wildcard (EMERGENCY*, *_MUSIC, *NAVI*). Lists are checked in order; first match wins.",
+    "Only streams the car answers for (getVolume >= 0) are ever shown; these rules only sort and label them."
+  ],
+
+  "deny": [
+    "AUDIO", "MIC", "ANNOUNCE", "BROADCAST", "EMERGENCY*", "UVOBLUE*", "PREVIEWAUDIO*",
+    "SYSTEMOFF", "POWEROFF", "AVOFF", "VOICE_MEMO_RECORD", "REARTALK", "VUI_REAR", "BUS_*", "CCU_UPDATE", "MAX"
+  ],
+
+  "autodetect": {
+    "core": [
+      "FM", "AM", "BTSTREAM", "BLUETOOTH", "RING", "BTSMSREADING", "NAVI", "NAVI_SOUNDEFFECT",
+      "USB_MUSIC", "MICOM_BEEP", "SYSTEM_ALARM"
+    ],
+    "hide_if_feature": [
+      ["MICOM_BEEP*", "com.hkmc.software.beep.hide_beep"]
+    ],
+    "manual_only": ["MICOM_BEEP_IME"],
+    "feature": [
+      ["AA*", "connectivity.androidauto"],
+      ["GSA", "connectivity.androidauto"],
+      ["DiPO*", "connectivity.carplay"],
+      ["CARLIFE*", "connectivity.carlife"],
+      ["MIRRORLINK*", "connectivity.mirrorlink"],
+      ["SIRIUS_XM", "sxm"],
+      ["NATURE_SOUND", "naturesound"],
+      ["VUI", "voicehandler"],
+      ["MELON*", "melon"], ["GENIE*", "genie"], ["KAKAO*", "kakao"], ["QQ_*", "qq"],
+      ["KAOLA*", "kaola"], ["JIOSAAVN*", "jiosaavn"], ["VIBE*", "vibe"],
+      ["DAB", "dab"], ["DMB", "dmb"], ["CMMB", "cmmb"], ["ISDB*", "isdb"], ["SOUNDHOUND", "soundhound"]
+    ]
+  },
+
+  "pages": ["Media", "Android Auto", "CarPlay", "Phone / Nav", "System", "Other"],
+
+  "page_rules": [
+    ["AA*", "Android Auto"], ["GSA", "Android Auto"],
+    ["DiPO*", "CarPlay"],
+    ["*BEEP*", "System"], ["SYSTEM_ALARM", "System"], ["NAVI_SOUNDEFFECT", "System"],
+    ["VUI", "System"], ["TTS*", "System"],
+    ["BLUETOOTH", "Phone / Nav"], ["RING", "Phone / Nav"], ["BTSMSREADING", "Phone / Nav"],
+    ["BTSIRI", "Phone / Nav"], ["*NAVI*", "Phone / Nav"],
+    ["FM", "Media"], ["AM", "Media"], ["SIRIUS_XM", "Media"], ["BTSTREAM", "Media"], ["USB_*", "Media"],
+    ["NATURE_SOUND", "Media"], ["AUX", "Media"], ["IPOD", "Media"], ["MY_MUSIC", "Media"], ["CDDVD", "Media"],
+    ["DAB", "Media"], ["DMB", "Media"], ["CMMB", "Media"], ["ISDB*", "Media"], ["DRM", "Media"],
+    ["MIRRORLINK", "Media"], ["*_MUSIC", "Media"], ["*_FM", "Media"]
+  ],
+  "default_page": "Other",
+
+  "beep": "MICOM_BEEP",
+
+  "labels": {
+    "FM": "FM Radio", "AM": "AM Radio", "SIRIUS_XM": "SiriusXM", "BTSTREAM": "Bluetooth Audio",
+    "USB_MUSIC": "USB Music", "NATURE_SOUND": "Sounds of Nature", "AUX": "AUX In",
+    "AAMUSIC": "AA Media", "AANAVI": "AA Navigation", "GSA": "Google Assistant", "AA_VR_AV": "AA Voice",
+    "DiPOMUSIC": "CarPlay Media", "DiPOALT": "CarPlay Navigation", "DiPOALTSOUND": "CarPlay Alerts",
+    "DiPOCALL": "CarPlay\nCall", "DiPORING": "CarPlay Ringtone", "DiPOSIRI": "Siri",
+    "BLUETOOTH": "Bluetooth Call", "RING": "Ringtone", "BTSMSREADING": "Message Read-out",
+    "BTSIRI": "Phone Assistant", "NAVI": "Navigation", "NAVI_SOUNDEFFECT": "Navigation Chimes",
+    "MICOM_BEEP": "Beep", "MICOM_BEEP_IME": "Keyboard Tone", "SYSTEM_ALARM": "System Alerts",
+    "VUI": "Voice Prompts", "TTS": "Text To Speech"
+  },
+
+  "default_order": [
+    "FM", "AM", "SIRIUS_XM", "BTSTREAM", "USB_MUSIC", "NATURE_SOUND",
+    "AAMUSIC", "AANAVI", "GSA", "AA_VR_AV",
+    "DiPOMUSIC", "DiPOALT", "DiPOSIRI", "DiPOCALL", "DiPORING", "DiPOALTSOUND",
+    "NAVI", "BLUETOOTH", "RING", "BTSMSREADING",
+    "VUI", "MICOM_BEEP", "MICOM_BEEP_IME", "NAVI_SOUNDEFFECT", "SYSTEM_ALARM"
+  ]
+}
