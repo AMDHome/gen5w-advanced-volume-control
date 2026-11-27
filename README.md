@@ -19,6 +19,37 @@ No HMG-API needed. It's an ordinary Android app that talks to the head unit's ow
 - **Beep on/off.** Setting Beep to **0** turns button beeps off. **+** turns them back on.
 - **Always current.** Levels are re-read twice a second, so changes made with the volume knob or in Settings show up right away.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github.com/user-attachments/assets/e95ae231-36a2-4227-ad58-ff022be37271" alt="Media page"><br>
+      <sub>Media</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github.com/user-attachments/assets/f18cfa5d-5c1c-4271-9a72-7a39d70cc2aa" alt="Android Auto page"><br>
+      <sub>Android Auto</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github.com/user-attachments/assets/85b72749-d2cf-4d47-9654-d16b25d42811" alt="CarPlay page"><br>
+      <sub>CarPlay</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github.com/user-attachments/assets/1ddc3c5e-7519-40ef-bf06-f732a85720c5" alt="System page"><br>
+      <sub>System</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="https://github.com/user-attachments/assets/a88fc41b-1303-4611-bbf5-54b6e81a6bd8" alt="Select streams" width="50%"><br>
+      <sub>Select streams</sub>
+    </td>
+  </tr>
+</table>
+
 ## Install
 
 You need [NEMESIS](https://github.com/xwtk/hmg_nemesis) on the head unit.
