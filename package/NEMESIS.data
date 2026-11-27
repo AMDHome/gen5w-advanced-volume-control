@@ -1,6 +1,6 @@
 [nemesis]
 version=1.1
-id=amdhome.advanced-volume-control
+id=org.amdhome.advanced-volume-control
 name=Advanced Volume Control
 type=application
 package-version=@VERSION@
